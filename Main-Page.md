@@ -1,1 +1,1 @@
-# Welcome to my BioInformatics 602 Projects Wiki
+# Welcome to my BioInformatics II Projects Wiki
