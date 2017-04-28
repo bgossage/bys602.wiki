@@ -2,6 +2,8 @@ My Final Project:  Evolutionary Relationships between Wasps and Ants.
 
 "Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
+"COX1":https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I
+
 ## First query 
 
  NCBI using Mitochondrial DNA (complete) for Solenopsis Invicta (Fire Ant)
