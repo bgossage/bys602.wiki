@@ -1,9 +1,16 @@
 # My Final Project:  Evolutionary Relationships between Wasps and Ants.
 
+## Statement of the Problem:
+
+## Hypothesis:
+
+## Materials:
+
+## Procedure:  
+
 "Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
 ***
-
 
 ## Articles
 
@@ -13,7 +20,9 @@
 
 "Gene Duplication":https://www.ncbi.nlm.nih.gov/pmc/articles/PMC449868/
 
-## First query 
+## Results (Data):
+
+###  First query 
 
  NCBI using Mitochondrial DNA (complete) for Solenopsis Invicta (Fire Ant)
 
@@ -173,3 +182,5 @@ _|        |_|  |__Ant (fungi gardener)____ Trachymyrmex septentrionalis isolate 
 
 
 <code>
+
+## Conclusions: 
