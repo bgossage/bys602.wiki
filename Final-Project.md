@@ -39,9 +39,17 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 ### Tree Evaluation
 
+## Results (Data):
+
+###  First query 
+
+ NCBI using Mitochondrial DNA (complete) for Solenopsis Invicta (Fire Ant)
+
+## Conclusions: 
+
+
 "Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
-***
 
 ## Articles
 
@@ -51,11 +59,3 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 "Gene Duplication":https://www.ncbi.nlm.nih.gov/pmc/articles/PMC449868/
 
-## Results (Data):
-
-###  First query 
-
- NCBI using Mitochondrial DNA (complete) for Solenopsis Invicta (Fire Ant)
-
-
-## Conclusions: 
