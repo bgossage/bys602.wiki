@@ -47,7 +47,7 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 
 
-[[https://github.com/bgossage/bys602/tree/master/Final_Project/plots/P_dom_vs_S_inv_mtDNA_storm.png]]
+[[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/P_dom_vs_S_inv_mtDNA_storm.png]]
 
 S. invicta (ant) vs P. domulus (social wasp)
 
