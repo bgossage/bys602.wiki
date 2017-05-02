@@ -4,7 +4,7 @@
 
 [Problem Statement](https://github.com/bgossage/bys602/wiki/Final-Project#statement-of-the-problem)
 
-[Hypothesis](https://github.com/bgossage/bys602/wiki/Final-Project#hypothese)
+[Hypothesis](https://github.com/bgossage/bys602/wiki/Final-Project#hypothesis)
 
 [Materials](https://github.com/bgossage/bys602/wiki/Final-Project#materials)
 
