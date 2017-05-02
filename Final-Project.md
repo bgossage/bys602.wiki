@@ -10,7 +10,7 @@
 
 [Procedure](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
 
-[Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
+[Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#conclusions)
 ***
 
 ## Statement of the Problem:
