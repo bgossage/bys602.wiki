@@ -2,6 +2,17 @@
 
 # Table of Contents
 
+[Problem Statement](https://github.com/bgossage/bys602/wiki/Final-Project#statement-of-the-problem)
+
+[Hypothesis](https://github.com/bgossage/bys602/wiki/Final-Project#hypothese)
+
+[Materials](https://github.com/bgossage/bys602/wiki/Final-Project#materials)
+
+[Procedure](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
+
+[Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
+***
+
 ## Statement of the Problem:
 
 ## Hypothesis:
