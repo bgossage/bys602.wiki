@@ -43,7 +43,7 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 ### Storm Plots
 
-![P_dom_vs_S_inv]( bys602/Final_Project/plots/P_dom_vs_S_inv_mtDNA_storm.png )
+![P_dom_vs_S_inv]( https://github.com/bgossage/bys602/tree/master/Final_Project/plots/P_dom_vs_S_inv_mtDNA_storm.png )
 
 ###  First query 
 
