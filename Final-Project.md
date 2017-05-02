@@ -25,6 +25,12 @@ Eusocial behavior in ants and wasps developed first in a common ancestor.  Molec
 
 ### Sequence Acquisition
 
+Solitary Wasp: Trypoxylon politum (Organ pipe mud dauber)
+
+Social Wasp: Polistes dominulus (European paper wasp)
+
+Ant:  Solenopsis Invicta:  (Red imported fire ant)
+
 ### Multiple Sequence Alignment
 
 ### Substitution Modeling
