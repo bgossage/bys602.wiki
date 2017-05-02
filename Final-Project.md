@@ -13,15 +13,25 @@
 [Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#conclusions)
 ***
 
-## Statement of the Problem:
+## Statement of the Problem
 
-## Hypothesis:
+## Hypothesis
 
-## Materials:
+Eusocial behavior in ants and wasps developed first in a common ancestor.  Molecular analysis of genomes or proteins from ants and eusocial wasps with show a higher degree of relatedness than that between ants and asocial wasp genera. 
 
-## Procedure:
+## Materials
 
+## Procedure
 
+### Sequence Acquisition
+
+### Multiple Sequence Alignment
+
+### Substitution Modeling
+
+### Tree Building
+
+### Tree Evaluation
 
 "Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
