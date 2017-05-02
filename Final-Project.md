@@ -17,7 +17,7 @@
 
 ## Hypothesis
 
-Eusocial behavior in ants and wasps developed first in a common ancestor.  Molecular analysis of genomes or proteins from ants and eusocial wasps with show a higher degree of relatedness than that between ants and asocial wasp genera. 
+Eusocial behavior in ants and wasps developed first in a common ancestor.  Molecular analysis of genomes or proteins from ants and eusocial wasps will show a higher degree of relatedness than that between ants and asocial wasp genera. 
 
 ## Materials
 
