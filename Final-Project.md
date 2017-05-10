@@ -67,6 +67,8 @@ species-specific FASTA files.  The source python code can be found in "storm_plo
           python storm_plot.py Trypoxylon_politum_CO1_cds.fasta Pol_d_mtDNA_CO1_cds.fasta
 
 
+"Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
+
 ## Results
 
 The storm plot between the ant and eusocial wasp does indicate a partial conserved region and so does the plot 
@@ -117,9 +119,6 @@ but are not conclusive.
 The ground has already been covered in detail here:
 
 "Evol History":http://www.cell.com/current-biology/fulltext/S0960-9822(17)30325-1
-
-
-"Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
 
 ## Articles
