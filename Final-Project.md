@@ -84,11 +84,6 @@ Trypoxylon  mean =  527.34  stdev =  76.83
 The combined histogram plots are consistent with these stats, but show a very broad scattering for the
 Polistes genera.  
 
-The ground has already been covered in detail here:
-
-"Evol History":http://www.cell.com/current-biology/fulltext/S0960-9822(17)30325-1
-
-
 ### Storm Plots
 
 [[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/P_dom_vs_T_pol_mtDNA_storm.png]]
@@ -117,6 +112,12 @@ represented in the data and the means are all within two standard deviations of 
 
 The results do show a stronger relationship between a eusocial wasp genera and Solenopis ants, 
 but are not conclusive.  
+
+
+The ground has already been covered in detail here:
+
+"Evol History":http://www.cell.com/current-biology/fulltext/S0960-9822(17)30325-1
+
 
 "Source Code and Data":https://github.com/bgossage/bys602/tree/master/Final_Project
 
