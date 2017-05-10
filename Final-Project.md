@@ -8,7 +8,7 @@
 
 [Procedure](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
 
-[Results](https://github.com/bgossage/bys602/wiki/Final-Project#results-(data))
+[Results](https://github.com/bgossage/bys602/wiki/Final-Project#results)
 
 [Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#conclusions)
 ***
@@ -55,7 +55,7 @@ is recorded and used to generate overlapping histograms for each genera.  The fi
    
       python align_fasta.py Aculeata_COX1_protein_2.fasta S_invicta_protein_CO1.fasta
 
-## Results (Data):
+## Results
 
 The storm plot between the ant and eusocial wasp does indicate a partial conserved region and so does the plot 
 between the two wasp sequences.  No indication of a conserved sequence appears in the ant versus
