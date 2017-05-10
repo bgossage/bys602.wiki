@@ -55,6 +55,18 @@ is recorded and used to generate overlapping histograms for each genera.  The fi
    
       python align_fasta.py Aculeata_COX1_protein_2.fasta S_invicta_protein_CO1.fasta
 
+### Storm Plots:
+ 
+   To look for conserved regions in the mtDNA sequences, storm plots were created for each pair of species
+-specific FASTA files.  The source python code can be found in "storm_plot.py".  The program usage is:
+
+          python storm_plot.py Pol_d_mtDNA_CO1_cds.fasta S_invicta_mtDNA_CO1_cds.fasta
+          
+          python storm_plot.py Trypoxylon_politum_CO1_cds.fasta S_invicta_mtDNA_CO1_cds.fasta
+          
+          python storm_plot.py Trypoxylon_politum_CO1_cds.fasta Pol_d_mtDNA_CO1_cds.fasta
+
+
 ## Results
 
 The storm plot between the ant and eusocial wasp does indicate a partial conserved region and so does the plot 
