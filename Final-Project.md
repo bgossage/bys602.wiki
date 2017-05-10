@@ -8,7 +8,7 @@
 
 [Procedure](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
 
-[Results](https://github.com/bgossage/bys602/wiki/Final-Project#results)
+[Results](https://github.com/bgossage/bys602/wiki/Final-Project#results-(data))
 
 [Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#conclusions)
 ***
