@@ -64,7 +64,9 @@ Mud Dauber sequences.
 The first-order statistics for sequence alignment scores with the S.invicta query sequence are:
 
 Solenopsis  mean =  877.52  stdev =  268.77
+
 Polistes    mean =  677.12  stdev =  380.21
+
 Trypoxylon  mean =  527.34  stdev =  76.83
 
 The combined histogram plots are consistent with these stats, but show a very broad scattering for the
