@@ -36,6 +36,36 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 ## Results (Data):
 
+The plot between the ant and eusocial wasp do indicate a partial conserved region and so does the plot 
+between the two wasp sequences.  No indication of a conserved sequence appears in the ant versus
+mud dauber sequences.
+
+The first-order statistics for sequence alignment scores with a S.invicta query sequence are:
+
+Solenopsis  mean =  877.52  stdev =  268.77
+Polistes    mean =  677.12  stdev =  380.21
+Trypoxylon  mean =  527.34  stdev =  76.83
+
+The combined histogram plots are consistent with these stats, but show a very broad scattering for the
+Polistes genera.  
+
+CONCLUSIONS:
+
+The storm plots are interesting and focusing on the sub-sequence regions that yield the linear patterns
+are a good place to start further investigation.
+
+While alignment score statistics are consistent with the hypothesis, Trypoxylon species are under-
+represented in the data and the means are all within two standard deviations of each other.
+
+The results do show a stronger relationship between a eusocial wasp genera and Solenopis ants, 
+but are not conclusive.  
+
+
+The ground has already been covered in detail here:
+
+"Evol History":http://www.cell.com/current-biology/fulltext/S0960-9822(17)30325-1
+
+
 ### Storm Plots
 
 [[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/P_dom_vs_T_pol_mtDNA_storm.png]]
@@ -49,6 +79,10 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 [[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/T_pol_vs_S_inv_mtDNA_storm.png]]
 
        Storm Plot: S. invicta (ant) vs T. politum (solitary wasp)
+
+[[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/alignment_histograms.png]]
+
+       Histograms of inter-species alignment scores
 
 ###  First query 
 
@@ -64,7 +98,7 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 "COX1":https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I
 
-"Evol History":http://www.cell.com/current-biology/fulltext/S0960-9822(17)30325-1
+
 
 "Gene Duplication":https://www.ncbi.nlm.nih.gov/pmc/articles/PMC449868/
 
