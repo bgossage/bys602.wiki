@@ -6,8 +6,6 @@
 
 [Hypothesis](https://github.com/bgossage/bys602/wiki/Final-Project#hypothesis)
 
-[Materials](https://github.com/bgossage/bys602/wiki/Final-Project#materials)
-
 [Procedure](https://github.com/bgossage/bys602/wiki/Final-Project#procedure)
 
 [Conclusions](https://github.com/bgossage/bys602/wiki/Final-Project#conclusions)
@@ -18,8 +16,6 @@
 ## Hypothesis
 
 Eusocial behavior in ants and wasps developed first in a common ancestor.  Molecular analysis of genomes or proteins from ants and eusocial wasps will show a higher degree of relatedness than that between ants and asocial wasp genera. 
-
-## Materials
 
 ## Procedure
 
