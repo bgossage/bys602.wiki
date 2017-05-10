@@ -33,24 +33,22 @@ Ant:  _Solenopsis invicta_:  (Red imported fire ant)
 
 ### Multiple Sequence Alignment
 
-### Substitution Modeling
-
-### Tree Building
-
-### Tree Evaluation
 
 ## Results (Data):
 
 ### Storm Plots
 
+[[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/P_dom_vs_T_pol_mtDNA_storm.png]]
 
-
-
+       Storm Plot: T. politum (solitary wasp) vs P. domulus (social wasp)
 
 [[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/P_dom_vs_S_inv_mtDNA_storm.png]]
 
        Storm Plot: S. invicta (ant) vs P. domulus (social wasp)
 
+[[https://github.com/bgossage/bys602/blob/master/Final_Project/plots/T_pol_vs_S_inv_mtDNA_storm.png]]
+
+       Storm Plot: S. invicta (ant) vs T. politum (solitary wasp)
 
 ###  First query 
 
