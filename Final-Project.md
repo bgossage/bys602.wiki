@@ -57,8 +57,8 @@ is recorded and used to generate overlapping histograms for each genera.  The fi
 
 ### Storm Plots:
  
-   To look for conserved regions in the mtDNA sequences, storm plots were created for each pair of species
--specific FASTA files.  The source python code can be found in "storm_plot.py".  The program usage is:
+   To look for conserved regions in the mtDNA sequences, storm plots were created for each pair of 
+species-specific FASTA files.  The source python code can be found in "storm_plot.py".  The program usage is:
 
           python storm_plot.py Pol_d_mtDNA_CO1_cds.fasta S_invicta_mtDNA_CO1_cds.fasta
           
